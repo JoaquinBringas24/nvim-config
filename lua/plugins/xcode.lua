@@ -1,6 +1,6 @@
 return {
-  "sainnhe/everforest",
-  name = "everforest",
+  "arzg/vim-colors-xcode",
+  name = "xcode",
   opts = {
     -- configuration options...
   },

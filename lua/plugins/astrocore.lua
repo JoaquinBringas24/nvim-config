@@ -34,7 +34,7 @@ return {
       },
       g = { -- vim.g.<key>
         -- configure global vim variables (vim.g)
-        -- NOTE: `mapleader` and `maplocalleader` must be set in the AstroNvim opts or before `lazy.setup`
+        --
         -- This can be found in the `lua/lazy_setup.lua` file
       },
     },
@@ -44,11 +44,13 @@ return {
       -- first key is the mode
       n = {
         -- second key is the lefthand side of the map
+        ["\\"] = false,
 
-        -- navigate buffer tabs
         ["<Leader>bl"] = { function() require("astrocore.buffer").nav(vim.v.count1) end, desc = "Next buffer" },
         ["<Leader>bh"] = { function() require("astrocore.buffer").nav(-vim.v.count1) end, desc = "Previous buffer" },
         ["<Leader>dd"] = {function() vim.diagnostic.open_float() end},
+        [":"] = {function() require("fine-cmdline").open {default_value = ""} end},
+        ["<Leader><Enter>"] = {"<cmd>MoltenEvaluateLine<cr>", desc = "Evaluate line", silent = true},
 
         -- mappings seen under group name "Buffer"
         ["<Leader>bd"] = {
