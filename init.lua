@@ -21,8 +21,6 @@ local config = {
   colorscheme = 'xcodedark'
 }
 
-vim.o.shell = "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe"
-
 require "lazy_setup"
 require "polish"
 vim.opt.shell = 'pwsh'
