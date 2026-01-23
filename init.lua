@@ -15,11 +15,8 @@ if not pcall(require, "lazy") then
   vim.cmd.quit()
 end
 
-local config = {
-  colorscheme = 'xcodedark'
-}
+vim.api.nvim_set_keymap('n', ':', '<cmd>FineCmdline<CR>', {noremap = true})
 
-vim.o.shell = "C:/Windows/System32/WindowsPowerShell/v1.0/powershell.exe"
 
 require "lazy_setup"
 require "polish"
