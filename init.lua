@@ -17,16 +17,14 @@ if not pcall(require, "lazy") then
   vim.cmd.quit()
 end
 
-local config = {
-  colorscheme = 'xcodedark'
-}
+vim.api.nvim_set_keymap('n', ':', '<cmd>FineCmdline<CR>', {noremap = true})
+
 
 require "lazy_setup"
 require "polish"
 vim.opt.shell = 'pwsh'
 vim.opt.shellcmdflag = '-nologo -noprofile -ExecutionPolicy RemoteSigned -command'
 vim.opt.shellxquote = ''
-
 
 -- vim.cmd("colorscheme xcodehc")
 vim.o.background = "dark"

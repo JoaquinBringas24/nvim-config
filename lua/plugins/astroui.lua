@@ -33,6 +33,7 @@ return {
       LSPLoading8 = "⠧",
       LSPLoading9 = "⠇",
       LSPLoading10 = "⠏",
+      Snippet = "󰩫 ",
     },
   },
 }
