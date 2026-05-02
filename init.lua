@@ -15,6 +15,8 @@ if not pcall(require, "lazy") then
   vim.cmd.quit()
 end
 
+vim.keymap.set("n", ":", "<cmd>FineCmdline<CR>", {noremap = true})
+
 local config = {
   colorscheme = 'xcodedark'
 }
